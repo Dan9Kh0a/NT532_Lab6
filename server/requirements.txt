@@ -1,0 +1,9 @@
+kafka-python==3.0.13
+paho-mqtt==2.2.0
+tensorflow==2.22.0
+scikit-learn==1.10.0
+scipy==1.18.1
+numpy==2.5.5
+opencv-python==5.1.0.95
+imageio==2.38.2
+six

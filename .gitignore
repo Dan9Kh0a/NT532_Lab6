@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Không đưa mô hình và ảnh khuôn mặt lên repo công khai
+server/models/
+Dataset/
+
+# File sinh ra khi chạy mã nguồn mẫu
+PROCESSED.png

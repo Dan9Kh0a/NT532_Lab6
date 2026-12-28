@@ -1,0 +1,2 @@
+kafka-python==3.0.13
+opencv-python  # chỉ cần khi dùng webcam, PuppyPi không cần
